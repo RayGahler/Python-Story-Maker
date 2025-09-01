@@ -1,0 +1,42 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# VS Code settings
+.vscode/
+
+# Environment variables
+.env
+
+# Output and temp files
+out/
+in/Thumbnails/
+in/Videos/
+in/Music/
+config/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Recovery and log files
+*.log
+*.tmp
+*.bak
+*.json
+*.checkpoint
+
+# Python egg files
+*.egg
+*.egg-info/
+dist/
+build/
